@@ -37,30 +37,22 @@ Total: **404,394** lines of code across **1816** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,381 · **Forks**: 1,592 · **Open issues**: 1,499 · **Contributors**: 149
+- **Stars**: 11,389 · **Forks**: 1,593 · **Open issues**: 1,502 · **Contributors**: 149
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 1190 · **Open PRs**: 0 · **Closed issues**: 1467 · **Open issues**: 32 · **Commits**: 5133
+- **Releases**: 81 · **Merged PRs**: 1192 · **Open PRs**: 14 · **Closed issues**: 1472 · **Open issues**: 30 · **Commits**: 5133
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 8 | 102 | 0 | 93 | 21 | 238 |
-| last60d | 2026-09-30 | 15 | 243 | 0 | 251 | 21 | 617 |
-| 90d | 2026-08-31 | 19 | 380 | 0 | 453 | 29 | 1181 |
-| last180d | 2026-06-02 | 31 | 687 | 0 | 830 | 30 | 2059 |
-| 360d | 2025-12-04 | 38 | 830 | 0 | 1015 | 32 | 2337 |
-| last720d | 2024-12-09 | 70 | 1118 | 0 | 1436 | 32 | 4875 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/inspector). **8** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.2.0` | ✅ latest |
+| 30d | 2026-10-31 | 8 | 104 | 14 | 97 | 19 | 0 |
+| last60d | 2026-10-01 | 14 | 243 | 14 | 254 | 19 | 0 |
+| 90d | 2026-09-01 | 19 | 379 | 14 | 446 | 27 | 0 |
+| last180d | 2026-06-03 | 31 | 687 | 14 | 833 | 28 | 0 |
+| 360d | 2025-12-05 | 37 | 831 | 14 | 1018 | 30 | 0 |
+| last720d | 2024-12-10 | 70 | 1120 | 14 | 1440 | 30 | 4864 |
 
 ## Improve this data
 
@@ -71,4 +63,4 @@ Install metadata for inspector lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:23:15Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:12:48Z._
