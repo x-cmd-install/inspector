@@ -37,22 +37,22 @@ Total: **404,394** lines of code across **1816** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,398 · **Forks**: 1,591 · **Open issues**: 1,510 · **Contributors**: 150
+- **Stars**: 11,408 · **Forks**: 1,599 · **Open issues**: 1,514 · **Contributors**: 149
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 1212 · **Open PRs**: 0 · **Closed issues**: 1493 · **Open issues**: 17 · **Commits**: 5133
+- **Releases**: 81 · **Merged PRs**: 1212 · **Open PRs**: 0 · **Closed issues**: 1493 · **Open issues**: 21 · **Commits**: 5133
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 8 | 124 | 0 | 117 | 6 | 114 |
-| last60d | 2026-10-02 | 14 | 263 | 0 | 272 | 6 | 460 |
-| 90d | 2026-09-02 | 19 | 399 | 0 | 457 | 14 | 1031 |
-| last180d | 2026-06-04 | 31 | 705 | 0 | 852 | 15 | 2046 |
-| 360d | 2025-12-06 | 37 | 851 | 0 | 1038 | 17 | 2327 |
-| last720d | 2024-12-11 | 70 | 1140 | 0 | 1460 | 17 | 4864 |
+| 30d | 2026-11-02 | 8 | 124 | 0 | 117 | 10 | 114 |
+| last60d | 2026-10-03 | 14 | 263 | 0 | 271 | 10 | 460 |
+| 90d | 2026-09-03 | 18 | 398 | 0 | 452 | 18 | 1031 |
+| last180d | 2026-06-05 | 30 | 704 | 0 | 850 | 19 | 2046 |
+| 360d | 2025-12-07 | 37 | 850 | 0 | 1037 | 21 | 2327 |
+| last720d | 2024-12-12 | 70 | 1140 | 0 | 1460 | 21 | 4864 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for inspector lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:01:53Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:39:13Z._
