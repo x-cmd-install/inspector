@@ -7,7 +7,7 @@ about:
   latestVersion: "2.17.0"
   latestRelease: "2.17.0"
   latestPrerelease: "2.0.0-rc.3"
-  collectedAt: 2026-12-02T21:38:44Z
+  collectedAt: 2026-12-04T01:07:40Z
 timeline:
   created: 2024-10-03
   lastCommit: 2026-11-27
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-11-27
   lastPrerelease: 2026-07-28
 popularity:
-  star: 11408
-  watcher: 70
-  fork: 1599
+  star: 11421
+  watcher: 71
+  fork: 1598
   release: 81
   contributor: 149
   pullRequest: 1581
@@ -31,53 +31,53 @@ language:
 totalBytes: 17978967
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 8
-    mergedPR: 124
+    mergedPR: 114
     openPR: 0
-    closedIssue: 117
+    closedIssue: 104
     openIssue: 10
     commit: 114
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 14
-    mergedPR: 263
+    mergedPR: 237
     openPR: 0
-    closedIssue: 271
+    closedIssue: 258
     openIssue: 10
     commit: 460
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 18
-    mergedPR: 398
+    mergedPR: 383
     openPR: 0
-    closedIssue: 452
+    closedIssue: 440
     openIssue: 18
     commit: 1031
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 30
-    mergedPR: 704
+    mergedPR: 703
     openPR: 0
-    closedIssue: 850
+    closedIssue: 847
     openIssue: 19
     commit: 2046
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 37
-    mergedPR: 850
+    mergedPR: 848
     openPR: 0
-    closedIssue: 1037
+    closedIssue: 1035
     openIssue: 21
     commit: 2327
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 70
-    mergedPR: 1140
+    mergedPR: 1139
     openPR: 0
-    closedIssue: 1460
+    closedIssue: 1459
     openIssue: 21
-    commit: 4864
+    commit: 4862
 total:
   release: 81
   mergedPR: 1212
@@ -87,7 +87,7 @@ total:
   commit: 5133
 ---
 path: /home/runner/.x-repo/github.com/modelcontextprotocol/inspector
-collectedAt: 2026-12-02T21:38:53Z
+collectedAt: 2026-12-04T01:07:47Z
 loc:
   TypeScript:
     code: 235652
