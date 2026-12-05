@@ -14,15 +14,15 @@ x install inspector
 
 ## Code insight
 
-Total: **404,394** lines of code across **1816** files in the top 5 languages.
+Total: **414,752** lines of code across **1869** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 235,652 | 54,461 | 22,869 | 1019 |
-| Tsx | 113,002 | 14,907 | 10,213 | 560 |
-| JavaScript | 32,273 | 10,404 | 2,545 | 154 |
+| TypeScript | 243,626 | 56,319 | 23,583 | 1061 |
+| Tsx | 115,367 | 15,249 | 10,375 | 571 |
+| JavaScript | 32,291 | 10,410 | 2,545 | 154 |
 | Json | 22,893 | 0 | 6 | 81 |
-| Css | 460 | 275 | 98 | 2 |
+| Css | 461 | 277 | 99 | 2 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **404,394** lines of code across **1816** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `2.17.0` (2026-11-27)
-- **Last commit**: 2026-11-27
+- **Latest**: `2.18.0` (2026-12-05)
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 11,421 · **Forks**: 1,598 · **Open issues**: 1,514 · **Contributors**: 149
+- **Stars**: 11,427 · **Forks**: 1,600 · **Open issues**: 1,545 · **Contributors**: 149
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 1212 · **Open PRs**: 0 · **Closed issues**: 1493 · **Open issues**: 21 · **Commits**: 5133
+- **Releases**: 83 · **Merged PRs**: 1219 · **Open PRs**: 0 · **Closed issues**: 1504 · **Open issues**: 41 · **Commits**: 5239
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 8 | 114 | 0 | 104 | 10 | 114 |
-| last60d | 2026-10-05 | 14 | 237 | 0 | 258 | 10 | 460 |
-| 90d | 2026-09-05 | 18 | 383 | 0 | 440 | 18 | 1031 |
-| last180d | 2026-06-07 | 30 | 703 | 0 | 847 | 19 | 2046 |
-| 360d | 2025-12-09 | 37 | 848 | 0 | 1035 | 21 | 2327 |
-| last720d | 2024-12-14 | 70 | 1139 | 0 | 1459 | 21 | 4862 |
+| 30d | 2026-11-05 | 8 | 89 | 0 | 98 | 30 | 180 |
+| last60d | 2026-10-06 | 16 | 243 | 0 | 264 | 30 | 526 |
+| 90d | 2026-09-06 | 20 | 380 | 0 | 447 | 38 | 1097 |
+| last180d | 2026-06-08 | 32 | 707 | 0 | 857 | 39 | 2112 |
+| 360d | 2025-12-10 | 39 | 855 | 0 | 1046 | 41 | 2393 |
+| last720d | 2024-12-15 | 72 | 1146 | 0 | 1470 | 41 | 4968 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for inspector lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:08:07Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:45:39Z._
