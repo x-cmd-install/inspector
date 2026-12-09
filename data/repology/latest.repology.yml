@@ -100,6 +100,18 @@
   licenses:
     - GPL-3.0-or-later
     - CC0-1.0
+- repo: nix_stable_26_11
+  srcname: inspector
+  visiblename: inspector
+  version: 0.2.0
+  origversion: null
+  status: newest
+  summary: Gtk4 Libadwaita wrapper for various system info cli commands
+  maintainers:
+    - mksafavi@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+    - CC0-1.0
 - repo: nix_unstable
   srcname: inspector
   visiblename: inspector
