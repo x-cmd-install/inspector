@@ -14,14 +14,14 @@ x install inspector
 
 ## Code insight
 
-Total: **427,684** lines of code across **1923** files in the top 5 languages.
+Total: **433,699** lines of code across **1947** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 250,411 | 59,585 | 24,467 | 1092 |
-| Tsx | 119,604 | 16,764 | 10,879 | 586 |
-| JavaScript | 33,519 | 10,635 | 2,643 | 162 |
-| Json | 23,605 | 0 | 6 | 81 |
+| TypeScript | 256,908 | 60,774 | 25,043 | 1124 |
+| Tsx | 118,782 | 16,858 | 10,760 | 576 |
+| JavaScript | 33,764 | 10,705 | 2,666 | 164 |
+| Json | 23,700 | 0 | 6 | 81 |
 | Css | 431 | 314 | 93 | 2 |
 
 ## Source
@@ -32,35 +32,27 @@ Total: **427,684** lines of code across **1923** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.0.9` (2026-12-11)
-- **Last commit**: 2026-12-11
+- **Latest**: `2.20.0` (2026-12-18)
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 11,520 · **Forks**: 1,616 · **Open issues**: 1,635 · **Contributors**: 149
+- **Stars**: 11,523 · **Forks**: 1,619 · **Open issues**: 1,638 · **Contributors**: 150
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 1310 · **Open PRs**: 1 · **Closed issues**: 1609 · **Open issues**: 26 · **Commits**: 5416
+- **Releases**: 86 · **Merged PRs**: 1314 · **Open PRs**: 0 · **Closed issues**: 1613 · **Open issues**: 25 · **Commits**: 5586
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 8 | 138 | 1 | 159 | 15 | 230 |
-| last60d | 2026-10-19 | 15 | 277 | 1 | 311 | 15 | 502 |
-| 90d | 2026-09-19 | 20 | 413 | 1 | 447 | 22 | 995 |
-| last180d | 2026-06-21 | 34 | 773 | 1 | 939 | 24 | 2201 |
-| 360d | 2025-12-23 | 40 | 940 | 1 | 1140 | 26 | 2501 |
-| last720d | 2024-12-28 | 74 | 1231 | 1 | 1574 | 26 | 5131 |
-
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/inspector). **9** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.2.0` | ✅ latest |
+| 30d | 2026-11-19 | 7 | 142 | 0 | 160 | 14 | 305 |
+| last60d | 2026-10-20 | 16 | 266 | 0 | 309 | 14 | 577 |
+| 90d | 2026-09-20 | 21 | 417 | 0 | 450 | 21 | 1070 |
+| last180d | 2026-06-22 | 35 | 776 | 0 | 942 | 23 | 2276 |
+| 360d | 2025-12-24 | 41 | 944 | 0 | 1144 | 25 | 2576 |
+| last720d | 2024-12-29 | 75 | 1235 | 0 | 1578 | 25 | 5301 |
 
 ## Improve this data
 
@@ -71,4 +63,4 @@ Install metadata for inspector lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:54Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:11:49Z._
