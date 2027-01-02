@@ -1,0 +1,149 @@
+about:
+  description: "Deterministic testing tools for MCP servers"
+  license: NOASSERTION
+  homepage: https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector
+  head: 8c38942
+  archived: false
+  latestVersion: "2.22.0"
+  latestRelease: "2.22.0"
+  latestPrerelease: "2.0.0-rc.3"
+  collectedAt: 2027-01-02T06:03:41Z
+timeline:
+  created: 2024-10-03
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
+  lastPrerelease: 2026-07-28
+popularity:
+  star: 11618
+  watcher: 70
+  fork: 1628
+  release: 90
+  contributor: 150
+  pullRequest: 1739
+  issue: 1696
+language:
+  TypeScript: 18881193
+  JavaScript: 1817650
+  CSS: 37607
+  HTML: 32035
+  Dockerfile: 7489
+totalBytes: 20775974
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 9
+    mergedPR: 158
+    openPR: 0
+    closedIssue: 175
+    openIssue: 7
+    commit: 356
+  last60d:
+    since: 2026-11-03
+    release: 17
+    mergedPR: 282
+    openPR: 0
+    closedIssue: 302
+    openIssue: 7
+    commit: 651
+  last90d:
+    since: 2026-10-04
+    release: 23
+    mergedPR: 420
+    openPR: 0
+    closedIssue: 454
+    openIssue: 7
+    commit: 961
+  last180d:
+    since: 2026-07-06
+    release: 39
+    mergedPR: 793
+    openPR: 0
+    closedIssue: 954
+    openIssue: 16
+    commit: 2357
+  last360d:
+    since: 2026-01-07
+    release: 45
+    mergedPR: 996
+    openPR: 0
+    closedIssue: 1204
+    openIssue: 18
+    commit: 2720
+  last720d:
+    since: 2025-01-12
+    release: 79
+    mergedPR: 1289
+    openPR: 0
+    closedIssue: 1643
+    openIssue: 18
+    commit: 5526
+total:
+  release: 90
+  mergedPR: 1370
+  openPR: 0
+  closedIssue: 1678
+  openIssue: 18
+  commit: 5817
+---
+path: /home/runner/.x-repo/github.com/modelcontextprotocol/inspector
+collectedAt: 2027-01-02T06:03:47Z
+loc:
+  TypeScript:
+    code: 278910
+    comments: 64010
+    blanks: 26752
+    files: 1201
+  Tsx:
+    code: 127328
+    comments: 17518
+    blanks: 11361
+    files: 605
+  JavaScript:
+    code: 34994
+    comments: 10904
+    blanks: 2746
+    files: 166
+  Json:
+    code: 23705
+    comments: 0
+    blanks: 6
+    files: 84
+  Css:
+    code: 435
+    comments: 314
+    blanks: 93
+    files: 2
+  Svg:
+    code: 48
+    comments: 0
+    blanks: 0
+    files: 3
+  Dockerfile:
+    code: 39
+    comments: 76
+    blanks: 11
+    files: 1
+  Html:
+    code: 27
+    comments: 59
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 15850
+    blanks: 4652
+    files: 59
+  Text:
+    code: 0
+    comments: 150
+    blanks: 36
+    files: 2
+total:
+  code: 466850
+  comments: 109235
+  blanks: 45761
+  files: 2125
+---
+
+---

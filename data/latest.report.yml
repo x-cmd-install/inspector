@@ -2,110 +2,110 @@ about:
   description: "Deterministic testing tools for MCP servers"
   license: NOASSERTION
   homepage: https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector
-  head: 71cb25b
+  head: 8c38942
   archived: false
-  latestVersion: "2.21.0"
-  latestRelease: "2.21.0"
+  latestVersion: "2.22.0"
+  latestRelease: "2.22.0"
   latestPrerelease: "2.0.0-rc.3"
-  collectedAt: 2027-01-01T06:46:59Z
+  collectedAt: 2027-01-02T06:03:41Z
 timeline:
   created: 2024-10-03
-  lastCommit: 2026-12-26
-  lastVersion: 2026-12-26
-  lastRelease: 2026-12-26
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
   lastPrerelease: 2026-07-28
 popularity:
-  star: 11610
+  star: 11618
   watcher: 70
   fork: 1628
-  release: 88
+  release: 90
   contributor: 150
-  pullRequest: 1730
-  issue: 1688
+  pullRequest: 1739
+  issue: 1696
 language:
-  TypeScript: 18649588
-  JavaScript: 1816515
+  TypeScript: 18881193
+  JavaScript: 1817650
   CSS: 37607
   HTML: 32035
   Dockerfile: 7489
-totalBytes: 20543234
+totalBytes: 20775974
 recent:
   last30d:
-    since: 2026-12-02
-    release: 7
-    mergedPR: 149
+    since: 2026-12-03
+    release: 9
+    mergedPR: 158
     openPR: 0
-    closedIssue: 158
-    openIssue: 16
-    commit: 327
+    closedIssue: 175
+    openIssue: 7
+    commit: 356
   last60d:
-    since: 2026-11-02
-    release: 15
-    mergedPR: 273
+    since: 2026-11-03
+    release: 17
+    mergedPR: 282
     openPR: 0
-    closedIssue: 285
-    openIssue: 16
-    commit: 622
+    closedIssue: 302
+    openIssue: 7
+    commit: 651
   last90d:
-    since: 2026-10-03
-    release: 21
-    mergedPR: 412
+    since: 2026-10-04
+    release: 23
+    mergedPR: 420
     openPR: 0
-    closedIssue: 439
-    openIssue: 16
-    commit: 932
+    closedIssue: 454
+    openIssue: 7
+    commit: 961
   last180d:
-    since: 2026-07-05
-    release: 37
-    mergedPR: 785
+    since: 2026-07-06
+    release: 39
+    mergedPR: 793
     openPR: 0
-    closedIssue: 937
-    openIssue: 25
-    commit: 2328
+    closedIssue: 954
+    openIssue: 16
+    commit: 2357
   last360d:
-    since: 2026-01-06
-    release: 43
-    mergedPR: 988
+    since: 2026-01-07
+    release: 45
+    mergedPR: 996
     openPR: 0
-    closedIssue: 1188
-    openIssue: 27
-    commit: 2691
+    closedIssue: 1204
+    openIssue: 18
+    commit: 2720
   last720d:
-    since: 2025-01-11
-    release: 77
-    mergedPR: 1280
+    since: 2025-01-12
+    release: 79
+    mergedPR: 1289
     openPR: 0
-    closedIssue: 1626
-    openIssue: 27
-    commit: 5483
+    closedIssue: 1643
+    openIssue: 18
+    commit: 5526
 total:
-  release: 88
-  mergedPR: 1361
+  release: 90
+  mergedPR: 1370
   openPR: 0
-  closedIssue: 1661
-  openIssue: 27
-  commit: 5774
+  closedIssue: 1678
+  openIssue: 18
+  commit: 5817
 ---
 path: /home/runner/.x-repo/github.com/modelcontextprotocol/inspector
-collectedAt: 2027-01-01T06:47:05Z
+collectedAt: 2027-01-02T06:03:47Z
 loc:
   TypeScript:
-    code: 275307
-    comments: 63396
-    blanks: 26476
-    files: 1185
+    code: 278910
+    comments: 64010
+    blanks: 26752
+    files: 1201
   Tsx:
-    code: 125467
-    comments: 17394
-    blanks: 11229
-    files: 602
+    code: 127328
+    comments: 17518
+    blanks: 11361
+    files: 605
   JavaScript:
-    code: 34975
-    comments: 10895
-    blanks: 2744
+    code: 34994
+    comments: 10904
+    blanks: 2746
     files: 166
   Json:
-    code: 23757
+    code: 23705
     comments: 0
     blanks: 6
     files: 84
@@ -131,8 +131,8 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 15844
-    blanks: 4648
+    comments: 15850
+    blanks: 4652
     files: 59
   Text:
     code: 0
@@ -140,11 +140,11 @@ loc:
     blanks: 36
     files: 2
 total:
-  code: 461421
-  comments: 108481
-  blanks: 45347
-  files: 2106
+  code: 466850
+  comments: 109235
+  blanks: 45761
+  files: 2125
 ---
 
 ---
-{"id":498123800,"author":{"login":"cliffhall","id":871933,"node_id":"MDQ6VXNlcjg3MTkzMw==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOM7KEns4dsMQY","tag_name":"2.21.0","target_commitish":"main","name":"2.21.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-26T06:38:07Z","updated_at":"2026-12-26T06:43:37Z","published_at":"2026-12-26T06:43:37Z","assets":[],"body":"## What's Changed\r\n\r\n### Security fixes\r\n\r\n* **An MCP App can no longer take keyboard focus from the Inspector.** While you work in the Inspector's own controls or dialogs, an app gets the keyboard only when you press Tab into it or click it. An app that takes it any other way is closed, with a notice that offers to reopen it (#3415). ([GHSA-xxr8-v7rm-cqp9](https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-xxr8-v7rm-cqp9))\r\n* **The blocked-address check covers more IPv6 forms.** Addresses that embed a blocked IPv4 address in the SIIT, 6to4 or IPv4-compatible form are now refused, as the IPv4-mapped and NAT64 forms already were (#3404). ([GHSA-2qr3-gwqx-23xc](https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-2qr3-gwqx-23xc))\r\n* **A download prompt now closes when a dedicated-origin app's page goes away.** This completes the 2.20.0 fix, which covered apps without their own origin (`_meta.ui.domain`) (#3413). ([GHSA-pm8r-w6jq-59hg](https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-pm8r-w6jq-59hg))\r\n\r\n### Other changes\r\n\r\n* Migrate to Hono 5 (#3297) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3344\r\n* chore(deps): upgrade the MCP TypeScript SDK to 2.6.0 by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3352\r\n* Pin an imported pypi package to its declared version (#3332) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3345\r\n* Refuse --web --dev in an installed package with a one-line error by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3346\r\n* fix(cli): send typed tool arguments verbatim (#3328) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3349\r\n* Keep idle SSE streams alive through a reverse proxy (#3331) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3351\r\n* Show tool hint counts in the Tools sidebar (#3333) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3342\r\n* fix: reload requestor tasks and paged lists after a sign-in that keeps the session (#3327) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3350\r\n* Keep a server's ordinary OAuth grant on IdP sign-out (#3315) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3347\r\n* mcpdo: opt-in idle timeout per connection (#3329) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3348\r\n* Leave excluded tools out of the paginated tool list by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3353\r\n* Tell a catalog edit from the original by contents, not mtime alone (#3354) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3356\r\n* List CLIENT_PORT in --web --help and point to it from --help by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3355\r\n* Name CLIENT_PORT in the PORT IS IN USE error by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3359\r\n* Keep the Paginated switch when a paginated list is a single page by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3360\r\n* Tools screen: Tool Response panel, aligned tool panels, and a Call History styled like the monitor by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3363\r\n* Web: show the Paginated switch only when a list has more than one page by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3365\r\n* docs(spec): Server Cards (SEP-2127) UI spec and wireframes by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3373\r\n* test-servers: Server Card fixture with an AI Catalog and broken variants by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3377\r\n* feat(server-card): shared core module and SDK shim by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3378\r\n* feat(server-card): import a server from a Server Card URL or AI Catalog (#3367) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3379\r\n* feat(server-card): show the connected server's Server Card and its differences (#3368) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3381\r\n* Server Cards: hosting checks report (core checks, modal, CLI server-card/check) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3380\r\n* fix(web): clear typed remote values when the server.json remote changes by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3385\r\n* feat(server-card): show the redirect chain so HTTP card provenance is exact by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3386\r\n* fix(server-card): bound card and catalog loads; refuse a wrong media type before the body by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3389\r\n* feat(cli): --server-card and --card-var to connect from a Server Card by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3387\r\n* feat(events): verify v1a webhook signatures against a trusted Server Card's keys (#3370) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3390\r\n* fix(server-card): mask secrets in two more import preview paths by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3392\r\n* fix(web): keep the Server Card import Back button whole; wrap long Server Card values by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3396\r\n* fix(cli): mask Server Card secrets in error envelopes, URL path included by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3397\r\n* Server Cards web: one coherent structure for import, Connection Info and hosting checks by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3399\r\n* fix(web): ask for a card URL when the import's action is Check (#3400) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3402\r\n* fix: group header-only fixed values with headers, not URL variables (#3401) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3403\r\n* fix(fetchGuard): block SIIT, 6to4 and IPv4-compatible forms of blocked addresses by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3406\r\n* fix(web): dismiss a download prompt when a dedicated-origin app's page goes away by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3414\r\n* fix(web): stop an MCP App from taking keyboard focus from the Inspector by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3416\r\n* Release 2.21.0 step 1: audit and bump to 2.21.0 by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3419\r\n* Release v2.21.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3421\r\n\r\n\r\n**Full Changelog**: https://github.com/modelcontextprotocol/inspector/compare/2.20.0...2.21.0\r\n**Release ledger for milestone branch**: [v2/chore/milestone-merge-v2.21.0](https://claude.ai/artifact/SJgGbjXb9dqQKnDyhZVTWH)\r\n\r\n## Thanks for helping us improve\r\n\r\nThis release addresses issues and vulnerabilities reported by these community members. Thank you for taking the time to report them:\r\n\r\n* @0718lol (#3327)\r\n* @katafractari (#3331)\r\n* @oursmemeg-dev (#3333)\r\n* @tmp-reg (#3329)\r\n* @uc4w6c (#3275)\r\n* @v0ropaev (#3328)\r\n* @vali-mohammadi (#3332)\r\n* @Gao2612 (GHSA-2qr3-gwqx-23xc)\r\n* @WHR-Beep (GHSA-xxr8-v7rm-cqp9)\r\n","mentions_count":10}
+{"id":507041166,"author":{"login":"cliffhall","id":871933,"node_id":"MDQ6VXNlcjg3MTkzMw==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOM7KEns4eONWO","tag_name":"2.22.0","target_commitish":"main","name":"2.22.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T23:52:12Z","updated_at":"2027-01-02T00:05:29Z","published_at":"2027-01-02T00:00:59Z","assets":[],"body":"## v1 has reached end of life\n\nInspector v1 reached end of life on January 1, 2027. It gets no fixes of any kind from now on, including security fixes. The last v1 release, 1.0.11, stays installable under the `v1-latest` tag but is unsupported. To upgrade, see the [v1 to v2 migration guide](https://github.com/modelcontextprotocol/inspector/blob/main/docs/v1-to-v2-migration.md).\n\n## What's Changed\r\n\r\n### Security fixes\r\n\r\n* **The Inspector now limits how much of a single HTTP response it holds in memory.** A successful response or stream event is limited to 16 MB by default, an error response to 4 MB, and an authorization or Server Card response to 4 MB. Bytes are counted after decompression. To accept larger responses from a server, raise **Max Response Size** in its Server Settings in the web client, or pass `--max-response-size <mb>` (1 to 256) to the CLI, the TUI or `mcpdo connect`. ([GHSA-hw5f-c6cc-f6q2](https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-hw5f-c6cc-f6q2))\r\n* **The web client limits how deeply it formats JSON that a server sends.** Deeply nested structured output, arguments, events, logs and schemas are shown in compact form, or with a short notice, instead of using up memory or crashing the page. ([GHSA-c258-5chc-p923](https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-c258-5chc-p923))\r\n\r\n### Other changes\r\n\r\n* fix(core): keep the connection up when the server refuses the GET stream by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3423\r\n* docs: retire v1 now that it has reached end of life by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3425\r\n* fix(web): count only responsive time in the swapped download prompt hold by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3426\r\n* fix: ask for a package's required arguments on server.json import by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3439\r\n* chore(deps): clear npm audit (minimatch, glob, ws) by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3441\r\n* fix: bound the size of every HTTP response a server can send by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3447\r\n* fix(web): bound pretty-printing of parsed JSON values before display by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3446\r\n* Release 2.22.0 step 1: audit and bump to 2.22.0 by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3454\r\n* Release v2.22.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/inspector/pull/3455\r\n\r\n\r\n**Full Changelog**: https://github.com/modelcontextprotocol/inspector/compare/2.21.0...2.22.0\r\n**Release ledger for milestone branch**: [v2/chore/milestone-merge-v2.22.0](https://claude.ai/artifact/CqMqQBTLfV3KEP6mJMyEAN)\r\n\r\n## Thanks for helping us improve\r\n\r\nThis release addresses issues and vulnerabilities reported by these community members. Thank you for taking the time to report them:\r\n\r\n* @SparshKesari (#3422)\r\n* @vali-mohammadi (#3431)\r\n* @Absarahmedofficial (GHSA-hw5f-c6cc-f6q2)\r\n* @errnex (GHSA-c258-5chc-p923)\r\n\n","mentions_count":5}
